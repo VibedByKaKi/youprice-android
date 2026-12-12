@@ -1,3 +1,9 @@
+[![](https://shields.kaki87.net/badge/github.com-main-blue?style=flat&logo=github)](https://github.com/VibedByKaKi/youprice-android)
+[![](https://shields.kaki87.net/github/stars/VibedByKaKi/youprice-android)](https://github.com/VibedByKaKi/youprice-android)
+
+[![](https://shields.kaki87.net/badge/git.kaki87.net-mirror-green?style=flat&logo=forgejo)](https://git.kaki87.net/VibedByKaKi/youprice-android)
+[![](https://shields.kaki87.net/gitea/stars/VibedByKaKi/youprice-android?gitea_url=https%3A%2F%2Fgit.kaki87.net&logo=forgejo)](https://git.kaki87.net/VibedByKaKi/youprice-android)
+
 # VibedByKaKi/youprice-android
 
 Lightweight pure-Kotlin Android client that shows the youprice.fr customer dashboard on one page: profile, orders and lines, consumption, invoices and support tickets.
@@ -17,7 +23,7 @@ The APK is a rolling GitHub prerelease on the [`latest`](https://github.com/Vibe
 
 ## Screenshot
 
-![](./screenshot.webp)
+![](.github/assets/screenshot.webp)
 
 ## Build
 
